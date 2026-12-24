@@ -1,93 +1,103 @@
-<h1 align="center">Hi 👋, I'm Samridhi Bansal</h1>
-<p align="center">
-[<img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452"/>](https://github.com/samridhi-star)
-[<img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=11d452"/>](https://www.linkedin.com/in/samridhi-bansal-34a40b30a/)
-[<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](bansalsamridhi10@gmail.com)
-</p>
 
-<hr/>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=samridhi-star&color=11d452&style=for-the-badge" alt="Visitor Badge" />
-</p>
+# Hi there, I'm Samridhi! 👋
 
-# 👋 Hi, I'm Samridhi Bansal!
+### 💫 About Me
 
-Welcome to my GitHub profile! I'm a **Computer Science Engineering student at Jaypee Institute of Information Technology (JIIT), Noida**, passionate about software development, problem-solving, and exploring the potential of Artificial Intelligence.
+👋 Hi! I'm a Computer Science Engineering student at Jaypee Institute of Information Technology (JIIT), Noida.
 
-I enjoy building practical applications, learning new technologies, and turning ideas into efficient solutions.
+🔭 Currently working with Python, Django, and AI/ML-based projects.
 
-### 💻 Technical Interests
+👯 Open to collaborating on AI/ML, Backend Development, and Open-Source projects.
 
-- **Backend Development:** Building web applications and REST APIs using Python, Django, and Django REST Framework.
-- **AI & Machine Learning:** Exploring Machine Learning, Generative AI, and AI Engineering.
-- **Data Analytics:** Working with Python, Pandas, NumPy, Scikit-learn, and Power BI.
-- **Problem Solving:** Practicing Data Structures & Algorithms and strengthening my programming fundamentals.
+🤝 Focused on improving problem-solving skills and building scalable applications.
 
-### 🌱 Currently Learning
+🌱 Learning Artificial Intelligence, Machine Learning, Generative AI, and Data Structures & Algorithms.
 
-- Artificial Intelligence and AI Engineering
-- Machine Learning and Generative AI
-- Data Structures & Algorithms
-- Building scalable and efficient applications
+💬 Ask me about Python, C++, Django REST Framework, SQL, Machine Learning, and Data Analytics.
+
+⚡ Fun fact: I enjoy solving DSA problems and exploring how AI can solve real-world challenges!
+
+---
+
+### 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](YOUR_CORRECT_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bansalsamridhi10@gmail.com)
+
+---
+
+### 💻 Tech Stack
+
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
+
+![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=flat&logo=django&logoColor=white)
+![Django REST](https://img.shields.io/badge/Django_REST-ff1709?style=flat&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
+![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white)
+
+![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-154f3c?style=flat)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-%23Clojure?style=flat&logo=swagger&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+
+---
 
 ### 🚀 Featured Projects
 
-- **JobTrack:** A Django-based job application tracking system with REST APIs and authentication.
-- **Movie Recommendation System:** A content-based recommendation system using Machine Learning and NLP.
-- **Personal Finance Analyzer:** A Python and Streamlit application for expense tracking and financial insights.
-- **Sales & Profit Dashboard:** An interactive Power BI dashboard for business analytics.
+- **JobTrack** – Django-based job application tracker with REST APIs, authentication, resume uploads, search, and filtering.
+- **Movie Recommendation System** – Content-based recommendation system using Machine Learning, NLP, cosine similarity, and Streamlit.
+- **Personal Finance Analyzer** – Python and Streamlit app for expense tracking, budgeting, and savings analysis.
+- **Sales & Profit Dashboard** – Interactive Power BI dashboard for business insights.
 
-### 🤝 Let's Connect!
+---
 
-I'm open to collaborating on interesting projects, exploring new technologies, and connecting with fellow developers.
+### 📊 GitHub Stats
 
-- **Email:** [bansalsamridhi10@gmail.com](mailto:bansalsamridhi10@gmail.com)
-- **GitHub:** [samridhi-star](https://github.com/samridhi-star)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/samridhi-bansal-34a40b30a/)
+![](https://github-readme-stats.shion.dev/api?username=samridhi-star&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 
-✨ *Always learning, building, and growing as a developer!*
+![](https://streak-stats.demolab.com/?user=samridhi-star&theme=dark&hide_border=false)
 
-## 🏆 GitHub Trophies
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=samridhi-star&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<p align="left">
-  <img src="https://github-profile-trophy-mu.vercel.app/?username=samridhi-star&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-</p>
+---
 
-## 💻 Tech Stack
+### 🏆 GitHub Trophies
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-102216?style=for-the-badge&logo=css3&logoColor=11d452" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/VS%20Code-102216?style=for-the-badge&logo=visualstudiocode&logoColor=11d452" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
+[![trophy](https://gitshine.com/trophy?username=samridhi-star&theme=dark&no-frame=false&no-bg=true&margin-w=4)](https://github.com/samridhi-star)
 
-## 📊 GitHub Analytics
+---
 
-<p align="left">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=samridhi-star&show_icons=true&bg_color=00000000&hide_border=true&title_color=11d452&icon_color=11d452" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=samridhi-star&layout=compact&bg_color=00000000&hide_border=true&title_color=11d452&icon_color=11d452" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samridhi-star&bg_color=00000000&hide_border=true&title_color=11d452&icon_color=11d452" alt="GitHub Streak" />
-</p>
+### 👀 Profile Views
 
+![Profile Views](https://komarev.com/ghpvc/?username=samridhi-star&color=blueviolet)
 
+---
+
+⭐ Thanks for visiting my profile! Happy Coding! 💜
