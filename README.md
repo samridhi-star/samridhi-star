@@ -2,7 +2,7 @@
 <p align="center">
 [<img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452"/>](https://github.com/samridhi-star)
 [<img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=11d452"/>](https://www.linkedin.com/in/samridhi-bansal-34a40b30a/)
-[<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](mailto:bansalsamridhi10@gmail.com)
+[<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](bansalsamridhi10@gmail.com)
 </p>
 
 <hr/>
