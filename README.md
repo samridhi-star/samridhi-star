@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Samridhi Bansal</h1>
 <p align="center">
 [<img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452"/>](https://github.com/samridhi-star)
-[<img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=11d452"/>](https://linkedin.com/in/www.linkedin.com/in/samridhi-bansal-34a40b30a)
+[<img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=11d452"/>](https://www.linkedin.com/in/samridhi-bansal-34a40b30a/)
 [<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](mailto:bansalsamridhi10@gmail.com)
 </p>
 
@@ -94,5 +94,3 @@ I'm open to collaborating on interesting projects, exploring new technologies, a
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=samridhi-star&bg_color=102216&color=11d452&line=11d452&point=11d452&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
----
-Built with [GPRG](https://gprg.bhalli.dev)
