@@ -90,7 +90,4 @@ I'm open to collaborating on interesting projects, exploring new technologies, a
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=samridhi-star&bg_color=00000000&hide_border=true&title_color=11d452&icon_color=11d452" alt="GitHub Streak" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samridhi-star&bg_color=102216&color=11d452&line=11d452&point=11d452&area=true&hide_border=true" alt="Activity Graph" />
-</p>
 
